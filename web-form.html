@@ -83,5 +83,20 @@
     <p>Please call (555)555-5555</p>
   </aside>
 
+
+  <script>
+    function validateEmail() {
+      var email = document.getElementById('email').value;
+      var confirmEmail = document.getElementById('confirm-email').value;
+
+      if (email !== confirmEmail) {
+        alert('The email addresses do not match. Please try again.');
+        return false; // Prevent form submission
+      }
+      return true; // Allow form submission if emails match
+    }
+  </script>
+
+
 </body>
 </html>
