@@ -1,0 +1,258 @@
+body, body.page1, body.page3{
+  margin: 0;
+  font-family:'Courier New', Courier, monospace;
+  background-color: #1E3D58;
+}
+
+body.blue{
+  #blue{
+  margin: 0;
+  font-family:'Courier New', Courier, monospace;
+  background-color: #B22222;}
+}
+
+/* Positioning for the absolute element */
+.absolute-box {
+  position: absolute;
+  top: 90px;
+  left: 130px;
+  padding: 10px;
+}
+
+/* Relative positioning */
+.relative-box {
+  position: relative;
+  left: 20px;
+  top: 10px;
+}
+
+header{
+  text-align: center;
+  padding: 30px;
+  color: white;
+}
+
+
+.header-content {
+  display: flex;
+  align-items: center;
+}
+
+.header-content img {
+  margin-right: 35px;
+}
+
+h1{
+  margin: 0;
+  font-size: 2em;
+}
+
+.content-wrapper {
+  display: flex;
+  margin: 15px 10px;
+  align-items: flex-start; /* Aligns photo and facts to the top */
+  width: 100%;
+}
+
+section.cover{
+  background-image: url(/lighthouse.png);
+  background-size: cover;
+  background-position: center;
+  width: 70%;
+  box-sizing: border-box;
+  color: white;
+  height: 500px;
+}
+
+section.demo1{
+  width: 70%;
+  box-sizing: border-box;
+  color: white;
+  height: 500px;
+  background-color: #B22222;
+  font-size: 14pt;
+  padding: 10px 5px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; /* Aligns items to the left */
+}
+
+#demo-blue{
+  width: 70%;
+  box-sizing: border-box;
+  color: white;
+  height: 500px;
+  background-color: #1E3D58;
+  font-size: 14pt;
+  padding: 10px 5px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; /* Aligns items to the left */
+}
+
+section.demo1 table {
+  margin-top: 30px;
+  width: 100%;
+  color: white;
+  border-collapse: collapse;
+}
+
+#demo-blue table {
+  margin-top: 30px;
+  width: 100%;
+  color: white;
+  border-collapse: collapse;
+}
+
+/* Align text in header and data cells */
+section.demo1 th, #demo-blue th,
+section.demo1 td, #demo-blue td {
+  text-align: left;
+}
+
+section.demo1 th:first-child, section.demo1 td:first-child,
+#demo-blue th:first-child, #demo-blue td:first-child {
+  width: 50%;  /* Set width for the first column */
+}
+
+.hide{
+  display: none;
+}
+
+section.demo1 td {
+  padding: 8px;
+}
+
+#demo-blue td {
+  padding: 8px;
+}
+
+section.demo1 td:nth-child(2) {
+  width: 70%;
+}
+
+#demo-blue td:first-child {
+  font-weight: bold;
+  color: black; /* Make text in column 1 black */
+  width: 30%;
+}
+
+#demo-blue td:nth-child(2) {
+  width: 70%;
+}
+
+aside.facts{
+  width:30%;
+  background-color:#B22222;
+  text-align: center;
+  font-size: 10pt;
+  padding: 20px;
+  box-sizing: border-box;
+  color: white;
+}
+
+aside.facts ol{
+  list-style-type: none;
+  padding-left: 0;
+}
+
+aside.facts ol li.header{
+  color: #1E3D58;
+  font-size: 17pt;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+aside.facts ol li{
+  margin-bottom: 61px;
+}
+
+nav.cities ul{
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+.fun-fact {
+    margin-top: auto; /* Pushes the Fun Fact section to the bottom of the box */
+    text-align: center; 
+}
+  
+.fact-title {
+    font-size: 1.2em; /* Slightly larger font for the title */
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+  
+.fact-content{
+    font-size: 1.1em;
+}
+
+#background-capitol{
+  width: 100%;
+  height: 500px;
+  background-color:#B22222;
+}
+
+#background-blueberries{
+  width: 100%;
+  height: 500px;
+}
+
+#background-coastline{
+  width: 100%;
+  height: 500px;
+}
+
+a.contact-link {
+  position: absolute;
+  top: 10px; /* Adjust the vertical spacing */
+  right: 10px; /* Adjust the horizontal spacing */
+  color: white; /* Make the link text white */
+  font-size: 16px; /* Adjust the font size as needed */
+  text-decoration: none; /* Remove underline */
+  font-weight: bold; /* Make the link text bold */
+}
+/*CITY LINKS*/
+
+a {
+  text-decoration: none; /* Removes underline from all links */
+}
+
+.city-block1 {
+  background-image: url(/capitol.png);
+  background-size: cover;
+}
+
+.city-block2 {
+  background-image: url(/blueberries.png);
+}
+
+.city-block3 {
+  background-image: url(/coastline2.png);
+  background-size: cover;
+}
+
+.city-block1, .city-block2, .city-block3 {
+  cursor: pointer;
+  text-align: center;
+  padding: 30px;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  background-position: center;
+  justify-content: center;
+  align-items: center;
+}
+ 
+
+.city-block1:hover,
+.city-block2:hover,
+.city-block3:hover {
+  transform: scale(1.05);
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
